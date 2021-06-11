@@ -2,8 +2,6 @@
 Deruptars are Avatars derived from your Stacks (STX) Deposit Address.
 
 ## How many Deruptars are possible?
-There can be a total of 1,220,096,908,800 permutations. 
-
 Deruptars have of 36 options (set) per slot (chest, eyes, glasses, hair, hat, skin, teeth): represented as 36 values:  `0-9` & `A-Z`
 
 We might ask how many unique ways we can arrange 8 from that set. 
@@ -17,6 +15,6 @@ When statisticians refer to permutations, they use a specific terminology. They 
 ### Consider the following: 
 If permutations were formed from just 3 letters (A, B, and C), that would make `n = 3`; and if each permutation consisted of 2 letters, so `r = 2`.
 
-The complete list of possible permutations would be: AB, AC, BA, BC, CA, and CB.
+The complete list of possible permutations would be: AA, AB, AC, BB, BA, BC, CC, CA, and CB. Making a total of 9 possible permutations.
 
 A permutation is an arrangement of all or part of a set of objects, **with** regard to the order of the arrangement.
