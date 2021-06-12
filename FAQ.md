@@ -2,7 +2,7 @@
 Deruptars are Avatars derived from your Stacks (STX) Deposit Address.
 
 ## How many Deruptars are possible?
-Deruptars are `8` digits strings, each digit being an option per slot (bg, skin, eyes, teeth, hair, hat, glasses, chest)
+Deruptars are `8` digits strings, each digit being an option per slot (skin, eyes, teeth, hair, hat, glasses, chest, background color)
 
 All represented as essentially a total of 36 distinct values:  `0-9` & `A-Z`
 
