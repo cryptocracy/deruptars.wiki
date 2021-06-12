@@ -17,11 +17,12 @@ If permutations were formed from just 3 letters (A, B, and C), that would make `
 
 The complete list of possible permutations would be: AA, AB, AC, BB, BA, BC, CC, CA, and CB. Making a total of 9 possible permutations.
 
-A permutation is an arrangement of all or part of a set of objects, **with** regard to the order of the arrangement.
+Our permutation calculation **needs also account for repetition.**
 
-And since technically our permutation calculation needs also account for repetition.
+This is what is called a combinatorics problem. 
 
-This is a combinatorics problem. Since each digit can hold `26 letters` plus `10 numerals` there can be `36` possible values in a slot. 
+Since each digit can hold `26 letters` plus `10 numerals` there can be `36` possible values in a slot. 
+
 There are `8` slots and repeats are allowed e.g. `11111111` ect. aka `(26+10) ^ 8`
 
 In other words: `2,821,109,907,456` in maximum. 
