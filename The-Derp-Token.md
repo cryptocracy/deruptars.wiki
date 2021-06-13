@@ -1,10 +1,10 @@
-### Vision Statement
+### Vision Statement:
 A network of Stackers interested in funding disruptive ideas. 
 
-### Slogan
+### Slogan:
 Disruptive Defi!
 
-### Token Distribution Mechanics
+### Token Distribution:
 To be announced....
 
 
