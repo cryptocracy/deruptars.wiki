@@ -1,5 +1,5 @@
 ### Vision Statement:
-A network of Stackers interested in funding disruptive ideas. 
+An idea whose time has come.
 
 ### Slogan:
 Disruptive Defi!
